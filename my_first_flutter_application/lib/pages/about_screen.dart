@@ -31,6 +31,19 @@ class MyAboutScreen extends StatelessWidget {
             color: Color.fromARGB(255, 0, 23, 63),
           ),
       ),
+      const SizedBox(height: 12),
+      const Padding(
+        padding: EdgeInsets.symmetric(horizontal: 24),
+        child: Text(
+          'Our collection focuses on clean layouts, thoughtful typography, and flexible components to help you build beautiful designs faster.',
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            fontSize: 16,
+            height: 1.4,
+            color: Color.fromARGB(255, 0, 23, 63),
+          ),
+        ),
+      ),
       const SizedBox(height: _spacing),
       ElevatedButton(
         onPressed: () {
@@ -56,6 +69,5 @@ class MyAboutScreen extends StatelessWidget {
     );
   }
 }
-
 
 
